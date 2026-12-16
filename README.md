@@ -80,7 +80,7 @@ The models were evaluated using two performance metrics:
 | Model | MAE | R² Score |
 |---|---:|---:|
 | Linear Regression | 0.533968 | 0.574969 |
-| Random Forest | 0.332456 | 0.802022 |
+| Random Forest | 0.339044 | 0.797420 |
 
 ### Model Selection and Interpretation
 
